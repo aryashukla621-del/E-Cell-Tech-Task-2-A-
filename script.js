@@ -16,7 +16,7 @@ async function convertCurrency() {
     return;
   }
 
-  resultText.innerText = "Converting...";
+  resultText.innerText = "Converting";
   resultText.style.color = "black";
 
   try {
